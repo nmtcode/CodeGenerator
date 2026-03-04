@@ -1,1 +1,41 @@
-"# CodeGenerator"  git init git add README.md git commit -m "first commit" git branch -M main git remote add origin https://github.com/nmtcode/CodeGenerator.git git push -u origin main
+🚀 Code Generator
+أداة ذكية لتوليد الأكواد البرمجية وتسريع عملية التطوير.
+
+📋 عن المشروع
+Code Generator هو تطبيق مكتوب بلغة https://www.google.com/search?q=%23C يهدف إلى مساعدة المبرمجين على إنشاء ملفات برمجية، قوالب، أو نصوص متكررة (Boilerplate code) بشكل آلي وسريع، مما يقلل من الأخطاء البشرية ويوفر الوقت الضائع في المهام الروتينية.
+
+✨ المميزات
+واجهة مستخدم سهلة: تصميم بسيط يعتمد على Windows Forms لسهولة الاستخدام.
+
+إنتاجية عالية: توليد ملفات كاملة (Classes, Methods) بضغطة زر.
+
+دعم ملفات متعددة: التعامل مع ملفات .cs وإعدادات المشروع.
+
+هيكلية منظمة: الكود مقسم بوضوح بين النوافذ (Forms) والمنطق البرمجي.
+
+🛠️ التقنيات المستخدمة
+لغة البرمجة: Chttps://www.google.com/search?q=%23 (C-Sharp)
+
+المنصة: .NET Framework / .NET Core
+
+الواجهة: Windows Forms (WinForms)
+
+🚀 البدء في الاستخدام
+للحصول على نسخة من المشروع وتشغيلها على جهازك:
+
+نسخ المستودع (Clone):
+
+Bash
+git clone https://github.com/nmtcode/CodeGenerator.git
+فتح المشروع:
+قم بفتح الملف CodeGenerator.sln باستخدام Visual Studio 2022 أو أحدث.
+
+التشغيل:
+اضغط على F5 أو زر Start لبناء المشروع وتشغيل الواجهة.
+
+📁 هيكلية الملفات المهمة
+frmMain.cs: الواجهة الرئيسية للتطبيق.
+
+frmLogin.cs: نافذة تسجيل الدخول للوصول للأداة.
+
+Program.cs: نقطة انطلاق التطبيق.
