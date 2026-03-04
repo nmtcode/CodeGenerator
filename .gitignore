@@ -1,0 +1,11 @@
+## Visual Studio Temporary Files
+.vs/
+[Bb]in/
+[Ob]j/
+*.user
+*.userosscache
+*.sln.doccache
+
+## OS generated files
+Thumbs.db
+Desktop.ini

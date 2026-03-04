@@ -1,0 +1,11 @@
+C:\Users\MC\source\repos\CodeGenerator\CodeGenerator\obj\Debug\net8.0\CodeGenerator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MC\source\repos\CodeGenerator\CodeGenerator\obj\Debug\net8.0\CodeGenerator.AssemblyInfoInputs.cache
+C:\Users\MC\source\repos\CodeGenerator\CodeGenerator\obj\Debug\net8.0\CodeGenerator.AssemblyInfo.cs
+C:\Users\MC\source\repos\CodeGenerator\CodeGenerator\obj\Debug\net8.0\CodeGenerator.csproj.CoreCompileInputs.cache
+C:\Users\MC\source\repos\CodeGenerator\CodeGenerator\bin\Debug\net8.0\CodeGenerator.deps.json
+C:\Users\MC\source\repos\CodeGenerator\CodeGenerator\bin\Debug\net8.0\CodeGenerator.dll
+C:\Users\MC\source\repos\CodeGenerator\CodeGenerator\bin\Debug\net8.0\CodeGenerator.pdb
+C:\Users\MC\source\repos\CodeGenerator\CodeGenerator\obj\Debug\net8.0\CodeGenerator.dll
+C:\Users\MC\source\repos\CodeGenerator\CodeGenerator\obj\Debug\net8.0\refint\CodeGenerator.dll
+C:\Users\MC\source\repos\CodeGenerator\CodeGenerator\obj\Debug\net8.0\CodeGenerator.pdb
+C:\Users\MC\source\repos\CodeGenerator\CodeGenerator\obj\Debug\net8.0\ref\CodeGenerator.dll

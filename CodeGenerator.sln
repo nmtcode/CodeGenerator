@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.34916.146
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WinFormCodeGenerator", "..\CodeGenerator1\WinFormCodeGenerator.csproj", "{32C40960-820D-4873-B83C-9B3CA2D684CE}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CodeGenerator", "CodeGenerator\CodeGenerator.csproj", "{CED4A797-F2CE-491F-A866-A1FB2B2AAE5B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{32C40960-820D-4873-B83C-9B3CA2D684CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32C40960-820D-4873-B83C-9B3CA2D684CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32C40960-820D-4873-B83C-9B3CA2D684CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32C40960-820D-4873-B83C-9B3CA2D684CE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CED4A797-F2CE-491F-A866-A1FB2B2AAE5B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CED4A797-F2CE-491F-A866-A1FB2B2AAE5B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CED4A797-F2CE-491F-A866-A1FB2B2AAE5B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CED4A797-F2CE-491F-A866-A1FB2B2AAE5B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {199F4EE8-4359-48F3-98AE-7AFE64032E02}
+	EndGlobalSection
+EndGlobal

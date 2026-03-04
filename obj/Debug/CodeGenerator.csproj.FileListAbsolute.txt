@@ -1,0 +1,11 @@
+C:\Users\MC\source\repos\CodeGenerator\bin\Debug\CodeGenerator.exe.config
+C:\Users\MC\source\repos\CodeGenerator\bin\Debug\CodeGenerator.exe
+C:\Users\MC\source\repos\CodeGenerator\bin\Debug\CodeGenerator.pdb
+C:\Users\MC\source\repos\CodeGenerator\obj\Debug\CodeGenerator.csproj.AssemblyReference.cache
+C:\Users\MC\source\repos\CodeGenerator\obj\Debug\CodeGenerator.frmLogin.resources
+C:\Users\MC\source\repos\CodeGenerator\obj\Debug\CodeGenerator.Properties.Resources.resources
+C:\Users\MC\source\repos\CodeGenerator\obj\Debug\CodeGenerator.csproj.GenerateResource.cache
+C:\Users\MC\source\repos\CodeGenerator\obj\Debug\CodeGenerator.csproj.CoreCompileInputs.cache
+C:\Users\MC\source\repos\CodeGenerator\obj\Debug\CodeGenerator.exe
+C:\Users\MC\source\repos\CodeGenerator\obj\Debug\CodeGenerator.pdb
+C:\Users\MC\source\repos\CodeGenerator\obj\Debug\CodeGenerator.frmMain.resources
