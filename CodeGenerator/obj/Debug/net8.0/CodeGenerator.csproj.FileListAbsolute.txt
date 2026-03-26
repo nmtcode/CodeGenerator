@@ -9,3 +9,4 @@ C:\Users\MC\source\repos\CodeGenerator\CodeGenerator\obj\Debug\net8.0\CodeGenera
 C:\Users\MC\source\repos\CodeGenerator\CodeGenerator\obj\Debug\net8.0\refint\CodeGenerator.dll
 C:\Users\MC\source\repos\CodeGenerator\CodeGenerator\obj\Debug\net8.0\CodeGenerator.pdb
 C:\Users\MC\source\repos\CodeGenerator\CodeGenerator\obj\Debug\net8.0\ref\CodeGenerator.dll
+C:\Users\MC\source\repos\CodeGenerator\CodeGenerator\obj\Debug\net8.0\CodeGenerator.sourcelink.json

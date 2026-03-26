@@ -16,6 +16,7 @@ namespace Code_Generator
         public bool GenerateBusiness { get; set; }
         public bool GenerateApi { get; set; }
         public bool GenerateStoredProcedure { get; set; }
+        public bool GenerateFlutter { get; set; }
     }
 
     public class CodeGenerator
@@ -63,6 +64,14 @@ namespace Code_Generator
                 {
                     var bll = new StoredProcedureGenerator().Generate(layerOptions);
                     SaveToFile(bll.ToString(), table.NameWithoutSuffix + ".sql", "StoredProcedure");
+                }
+                if (_options.GenerateFlutter)
+                {
+                    var bll = new FlutterDTOGenerator().Generate(layerOptions);
+                    SaveToFile(bll.ToString(), table.NameWithoutSuffix + ".dart", "FlutterDTO");
+
+                    bll = new FlutterServiceGenerator().Generate(layerOptions);
+                    SaveToFile(bll.ToString(), table.NameWithoutSuffix + ".dart", "FlutterService");
                 }
             }
 
@@ -128,4 +137,21 @@ namespace Code_Generator
         }
 
     }
+    public class FlutterDTOGenerator : ILayer
+    {
+        public StringBuilder Generate(LayerOptions layerOptions)
+        {
+            return new clsFlutter(layerOptions).GenerateFlutterDTO();
+        }
+
+    }
+    public class FlutterServiceGenerator : ILayer
+    {
+        public StringBuilder Generate(LayerOptions layerOptions)
+        {
+            return new clsFlutter(layerOptions).GenerateFlutterService();
+        }
+
+    }
+
 }
